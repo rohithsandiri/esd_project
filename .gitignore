@@ -1,2 +1,5 @@
 # Project exclude paths
 /server/target/
+.idea/
+.DS_Store.idea/
+.DS_Store
